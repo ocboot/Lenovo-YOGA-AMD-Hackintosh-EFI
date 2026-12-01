@@ -1,0 +1,36 @@
+{
+  "repo": "Lenovo-YOGA-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "Lenovo YOGA AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo YOGA AMD (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "lenovo",
+    "yoga"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/Lenovo/YOGA/14s ACH ARH 2021",
+      "slug": "lenovo-yoga-14s-2021-ach-arh-efi",
+      "title_en": "Lenovo Yoga 14s 2021 ACH ARH Ryzen",
+      "folder": "Lenovo-Yoga-14s-2021-ACH-ARH-Ryzen",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/YOGA/16s ACH 2022 P",
+      "slug": "lenovo-yoga-16s-ach-2022-p-efi",
+      "title_en": "Lenovo Yoga 16s ACH 2022 P",
+      "folder": "Lenovo-Yoga-16s-ACH-2022-P",
+      "version": "1.0.8"
+    }
+  ]
+}
