@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **Lenovo Yoga 14s 2021 ACH ARH Ryzen** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-14s-2021-ACH-ARH-Ryzen-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-14s-2021-ach-arh-efi/)
-- **Lenovo Yoga 16s ACH 2022 P** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-16s-ACH-2022-P-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-16s-ach-2022-p-efi/)
+- **Lenovo Yoga 14s 2021 ACH ARH Ryzen** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-14s-2021-ACH-ARH-Ryzen-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-14s-2021-ach-arh-hackintosh-efi/)
+- **Lenovo Yoga 16s ACH 2022 P** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-16s-ACH-2022-P-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-16s-ach-2022-p-hackintosh-efi/)
 
 ## Installation Guide
 
